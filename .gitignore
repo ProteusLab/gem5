@@ -15,6 +15,9 @@ m5out
 /docs/_build
 /ext/dramsim2/DRAMSim2
 /ext/mcpat/regression/*/*.out
+/ext/protea/Protea
+/ext/lira/LIRA
+/ext/lira-tools/lira-tools
 /util/m5/*.o
 /util/m5/*.a
 /util/m5/m5
@@ -38,3 +41,11 @@ configs/dram/lowp_sweep.cfg
 .vscode
 typings
 .DS_Store
+
+/src/arch/*/insts/protea_base_ops.hh
+/src/arch/*/insts/protea_base_ops.cc
+
+/src/arch/*/insts/protea_decoder.cc
+/src/arch/*/insts/protea_decoder.hh
+
+/src/arch/*/lira/

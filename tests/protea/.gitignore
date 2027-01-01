@@ -1,0 +1,3 @@
+# Generated comparison data and plots (tens of MB): regenerate with compare_o3.py / plot_compare.py.
+results/
+__pycache__/

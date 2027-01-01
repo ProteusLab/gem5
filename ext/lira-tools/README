@@ -1,0 +1,17 @@
+lira-tools dependency
+=====================
+
+lira-tools generates the gem5 ISA description (StaticInst classes, decoder and
+base operations) from the LIRA IR. It is used by the --enable-protea builds.
+
+Repository: https://github.com/ProteusLab/lira-tools
+
+To clone:
+    git clone https://github.com/ProteusLab/lira-tools.git ext/lira-tools/lira-tools
+
+An existing checkout can be used through a symlink:
+    ln -s <path to lira-tools> ext/lira-tools/lira-tools
+
+The checkout must contain the gem5 generator (sim/gem5). The Protea and LIRA
+sources are downloaded by the lira-tools build. Requires cmake, ruby and
+python >= 3.12.
